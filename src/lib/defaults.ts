@@ -41,7 +41,7 @@ export function normalizeProject(raw: Partial<Project> & { id: string }): Projec
   return {
     ...base, ...raw,
     theme: { ...base.theme, ...(raw.theme ?? {}) },
-    profiles: (raw.profiles ?? []).map((p) => ({ role: '', ...p })),
+    profiles: (raw.profiles ?? []).map((p) => ({ ...p, role: p.role ?? '' })),
     categories: cats,
     music: raw.music ?? [],
     audio: raw.audio ?? [],
