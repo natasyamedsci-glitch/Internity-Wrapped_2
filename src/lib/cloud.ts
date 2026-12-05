@@ -5,8 +5,8 @@ import { normalizeProject } from './defaults'
 import { ensureSession, supabase } from './supabase'
 
 // Ubah dua konstanta ini kalau nama tabel / bucket di Supabase kamu berbeda.
-const TABLE = 'wrapped_projects'
-const BUCKET = 'wrapped-assets'
+const TABLE = 'iw2_projects'
+const BUCKET = 'iw2-assets'
 const UPLOADED_KEY = 'iw-uploaded-assets'
 
 const uploaded = (): Set<string> => {
